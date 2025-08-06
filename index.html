@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Colegio Las Águilas</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Colegio Las Águilas</h1>
+      <p>Formando líderes con valores y excelencia académica</p>
+    </header>
+
+    <main>
+      <section class="info">
+        <h2>Bienvenido</h2>
+        <p>
+          Conoce más sobre nuestros programas educativos, admisiones y valores
+          institucionales.
+        </p>
+      </section>
+    </main>
+
+    <!-- Botón flotante para abrir el bot -->
+    <button id="chatToggle" aria-label="Abrir chatbot">💬</button>
+
+    <!-- Ventana del chatbot -->
+    <div id="chatContainer" class="hidden">
+      <div id="chatHeader">
+        <span>🤖 CHATBOT</span>
+        <button id="closeChat" aria-label="Cerrar chatbot">✖</button>
+      </div>
+      <div id="chat">
+        <div class="bot">Hola 👋 ¿En qué puedo ayudarte hoy?</div>
+      </div>
+      <div id="inputArea">
+        <input
+          type="text"
+          id="userInput"
+          placeholder="Escribe tu pregunta..."
+        />
+        <button id="sendBtn">Enviar</button>
+      </div>
+    </div>
+
+    <script src="bot.js"></script>
+  </body>
+</html>
